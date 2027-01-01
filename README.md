@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks Advanced Threat Prevention](https://paloaltonetworks.com)**  
-
-  Cloud-delivered inline intrusion prevention system (IPS) using deep learning to detect and block zero-day exploits, command-and-control traffic, and evasive malware in real time.
-
-
-
-- **[CrowdStrike Falcon Prevent](https://crowdstrike.com)**  
-
-  Next-generation antivirus and threat prevention platform combining AI/ML behavioral prevention, exploit blocking, and global threat intelligence to stop breaches before execution.
-
-
-
-- **[SentinelOne Singularity](https://sentinelone.com)**  
-
-  Autonomous AI threat prevention platform delivering real-time static and behavioral blocking, active network isolation, and automated ransomware rollback across endpoints and cloud workloads.
-
-
-
-- **[Microsoft Defender (XDR & Threat Protection)](https://microsoft.com)**  
-
-  Integrated cloud-native threat prevention suite protecting identities, endpoints, email (Defender for Office 365), and cloud apps with automated attack disruption.
-
-
-
-- **[Zscaler Zero Trust Exchange (Advanced Threat Protection)](https://zscaler.com)**  
-
-  Cloud-native security service edge (SSE) platform providing inline SSL/TLS inspection, cloud sandboxing, browser isolation, and zero-day malware blocking.
-
-
-
-- **[Check Point Harmony & ThreatCloud AI](https://checkpoint.com)**  
-
-  Prevention-first security suite offering zero-day phishing prevention, file sanitization (CDR), endpoint behavioral blocking, and global AI threat intelligence.
-
-
-
-- **[Fortinet FortiGuard Labs / FortiGate ATP](https://fortinet.com)**  
-
-  AI-powered security services delivering inline IPS, automated malware sandboxing, DNS filtering, and coordinated threat prevention across network and cloud firewalls.
-
-
-
-- **[Cisco Talos & Cisco Secure](https://talosintelligence.com)**  
-
-  Threat intelligence and prevention ecosystem powering inline IPS, secure email/web gateways, and automated zero-day protection across Cisco security products.
-
-
-
-- **[Sophos Intercept X](https://sophos.com)**  
-
-  Deep-learning endpoint protection platform featuring CryptoGuard anti-ransomware, exploit prevention, and synchronized active threat containment.
-
-
-
-- **[Trellix XDR & Advanced Threat Defense](https://trellix.com)**  
-
-  Adaptive cybersecurity platform uniting network IPS, dynamic malware sandboxing, email security, and endpoint prevention into automated defense workflows.
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Rev / Val) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Defender (XDR & Threat Protection)](https://microsoft.com)** | Integrated cloud-native threat prevention suite protecting identities, endpoints, email (Defender for Office 365), and cloud apps with automated attack disruption. | $3.00/user/mo (Defender for Business) | 30-day free trial (up to 25 users) | $245B+ rev |
+| **[Cisco Talos & Cisco Secure](https://talosintelligence.com)** | Threat intelligence and prevention ecosystem powering inline IPS, secure email/web gateways, and automated zero-day protection across Cisco security products. | $2.00/endpoint/mo (Secure Endpoint) | 30-day free trial (full features) | $54B+ rev |
+| **[Palo Alto Networks Advanced Threat Prevention](https://paloaltonetworks.com)** | Cloud-delivered inline intrusion prevention system (IPS) using deep learning to detect and block zero-day exploits, command-and-control traffic, and evasive malware in real time. | $100/mo (VM-Series / NGFW ATP add-on) | 30-day free trial (VM-Series) | $8.0B+ ARR |
+| **[Fortinet FortiGuard Labs / FortiGate ATP](https://fortinet.com)** | AI-powered security services delivering inline IPS, automated malware sandboxing, DNS filtering, and coordinated threat prevention across network and cloud firewalls. | $42/mo (FortiGate 40F ATP bundle) | 30-day free trial (FortiGate VM) | $5.3B+ rev |
+| **[CrowdStrike Falcon Prevent](https://crowdstrike.com)** | Next-generation antivirus and threat prevention platform combining AI/ML behavioral prevention, exploit blocking, and global threat intelligence to stop breaches before execution. | $5.00/device/mo (Falcon Go, billed annually) | 15-day free trial (no CC required) | $3.9B+ ARR |
+| **[Check Point Harmony & ThreatCloud AI](https://checkpoint.com)** | Prevention-first security suite offering zero-day phishing prevention, file sanitization (CDR), endpoint behavioral blocking, and global AI threat intelligence. | $3.75/user/mo (Harmony Endpoint) | 30-day free trial (full suite) | $2.5B+ rev |
+| **[Zscaler Zero Trust Exchange (ATP)](https://zscaler.com)** | Cloud-native security service edge (SSE) platform providing inline SSL/TLS inspection, cloud sandboxing, browser isolation, and zero-day malware blocking. | $6.00/user/mo (ZIA Business) | 30-day free trial (guided PoC) | $2.1B+ ARR |
+| **[Trellix XDR & Advanced Threat Defense](https://trellix.com)** | Adaptive cybersecurity platform uniting network IPS, dynamic malware sandboxing, email security, and endpoint prevention into automated defense workflows. | $3.33/endpoint/mo (Endpoint Security) | 30-day free trial (enterprise PoC) | $1.7B+ est. rev |
+| **[Sophos Intercept X](https://sophos.com)** | Deep-learning endpoint protection platform featuring CryptoGuard anti-ransomware, exploit prevention, and synchronized active threat containment. | $3.00/user/mo (Intercept X Advanced) | 30-day free trial (no CC required) | $1.1B+ ARR |
+| **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous AI threat prevention platform delivering real-time static and behavioral blocking, active network isolation, and automated ransomware rollback across endpoints and cloud workloads. | $5.83/endpoint/mo (Singularity Core) | 30-day free trial (via AWS Marketplace) | $800M+ ARR |
 
 
 
