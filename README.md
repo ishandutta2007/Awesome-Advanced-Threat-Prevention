@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Advanced Threat Prevention Banner" width="100%"/>
+</p>
+
 # Awesome-Advanced-Threat-Prevention
 
 ## 🛡️ Top Advanced Threat Prevention (ATP) Ecosystem
