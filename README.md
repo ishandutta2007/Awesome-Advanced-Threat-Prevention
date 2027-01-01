@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Advanced Threat Prevention (ATP) market is estimated at **$14B–$18B+ annually**, driven by rising zero-day exploits, ransomware-as-a-service, and cloud-native attack surfaces. The sector is **moderately concentrated** among major platform consolidators (Microsoft, Palo Alto Networks, CrowdStrike, Cisco, Fortinet) that bundle endpoint, network, and cloud prevention, while specialized open-source and eBPF-native tools compete on transparency, self-hosting, and kernel-level control.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Rev / Val) |
