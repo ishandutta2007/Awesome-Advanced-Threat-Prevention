@@ -4,6 +4,12 @@
 
 # Awesome-Advanced-Threat-Prevention
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 ## 🛡️ Top Advanced Threat Prevention (ATP) Ecosystem
 
 **Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
@@ -38,11 +44,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Advanced Threat Prevention (ATP) market is estimated at **$14B–$18B+ annually**, driven by rising zero-day exploits, ransomware-as-a-service, and cloud-native attack surfaces. The sector is **moderately concentrated** among major platform consolidators (Microsoft, Palo Alto Networks, CrowdStrike, Cisco, Fortinet) that bundle endpoint, network, and cloud prevention, while specialized open-source and eBPF-native tools compete on transparency, self-hosting, and kernel-level control.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Rev / Val) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +65,7 @@ The global Advanced Threat Prevention (ATP) market is estimated at **$14B–$18B
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Self-hosted open-source DNS sinkhole server configurable with threat-intelligence blocklists to block malware C2 callbacks, phishing domains, and cryptomining at the DNS layer.
@@ -139,10 +145,20 @@ The global Advanced Threat Prevention (ATP) market is estimated at **$14B–$18B
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
 1. Fork the repo.
 
 2. Add/edit entries in `README.md` (follow existing format).
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Advanced-Threat-Prevention&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Advanced-Threat-Prevention&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Advanced-Threat-Prevention**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with fellow security engineers and researchers.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20me%20a%20coffee-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
